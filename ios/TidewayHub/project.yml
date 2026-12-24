@@ -4,7 +4,7 @@
 #   open TidewayHub.xcodeproj
 name: TidewayHub
 options:
-  bundleIdPrefix: com.example.tidewayhub   # change to your own reverse domain
+  bundleIdPrefix: com.elka.tidewayhub
   deploymentTarget:
     iOS: "26.0"
   createIntermediateGroups: true
@@ -13,6 +13,8 @@ settings:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "0.1.0"
     CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ZD4378PZJN
+    CODE_SIGN_STYLE: Automatic
 targets:
   TidewayHub:
     type: application
@@ -32,12 +34,14 @@ targets:
         ThamesWaterClientSecret: $(THAMES_WATER_CLIENT_SECRET)
         # Background checks for flag changes and sewage discharges (AlertService)
         UIBackgroundModes: [fetch]
-        BGTaskSchedulerPermittedIdentifiers: [com.example.tidewayhub.app.refresh]
+        BGTaskSchedulerPermittedIdentifiers: [com.elka.tidewayhub.app.refresh]
+        # The app only uses standard HTTPS, so no export-compliance paperwork
+        ITSAppUsesNonExemptEncryption: false
     dependencies:
       - target: TidewayWidget
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.example.tidewayhub.app
+        PRODUCT_BUNDLE_IDENTIFIER: com.elka.tidewayhub.app
         TARGETED_DEVICE_FAMILY: "1,2"          # iPhone + iPad
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: "Tideway Hub"
@@ -49,8 +53,8 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        DEVELOPMENT_TEAM: ZD4378PZJN
         CODE_SIGN_STYLE: Automatic
-        # Set your (free) Apple ID team in Xcode > Signing & Capabilities
 
   # Home Screen and Lock Screen widget. Shares a few model files with the app.
   TidewayWidget:
@@ -73,8 +77,28 @@ targets:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.example.tidewayhub.app.widget   # must start with the app's identifier
+        PRODUCT_BUNDLE_IDENTIFIER: com.elka.tidewayhub.app.widget   # must start with the app's identifier
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
+        DEVELOPMENT_TEAM: ZD4378PZJN
         CODE_SIGN_STYLE: Automatic
         SKIP_INSTALL: YES
+
+# Shared scheme (written to xcshareddata), so it's the same on every Mac and in CI.
+schemes:
+  TidewayHub:
+    build:
+      targets:
+        TidewayHub: all
+        TidewayWidget: all
+    run:
+      config: Debug
+      executable: TidewayHub
+    test:
+      config: Debug
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

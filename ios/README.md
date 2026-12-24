@@ -17,10 +17,11 @@ xcodegen                         # generates TidewayHub.xcodeproj from project.y
 open TidewayHub.xcodeproj
 ```
 
-Pick an iPhone or iPad simulator and press Run. To run on your own phone: select
-the TidewayHub target > Signing & Capabilities > Team = your Apple ID, and change the
-bundle identifier (`com.example.tidewayhub.app`) to something unique. Free-account
-installs expire after 7 days; just run again from Xcode.
+Pick an iPhone or iPad simulator and press Run. Signing is already set in
+`project.yml`: team `ZD4378PZJN`, automatic signing, bundle IDs
+`com.elka.tidewayhub.app` (app) and `com.elka.tidewayhub.app.widget` (widget).
+Change them there, not in Xcode, or the next `xcodegen` run will undo it. The
+`TidewayHub` scheme is shared, so it's committed with the project.
 
 Re-run `xcodegen` whenever you add or remove Swift files.
 
