@@ -13,7 +13,7 @@ import UserNotifications
 @MainActor
 final class AlertService {
     static let shared = AlertService()
-    static let refreshTaskID = "com.example.tidewayhub.app.refresh"
+    static let refreshTaskID = "com.elka.tidewayhub.app.refresh"
 
     enum FlagAlerts: String, CaseIterable, Identifiable {
         case off = "Off", upgrades = "Only when it goes up", any = "Any change"
