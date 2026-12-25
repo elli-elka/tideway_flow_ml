@@ -1,0 +1,656 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02B31C277033D1DAE287A546 /* FlagGauge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39FE2A11107BE48026697179 /* FlagGauge.swift */; };
+		08EAA27284485A4BF68A976A /* Feed.swift in Sources */ = {isa = PBXBuildFile; fileRef = E79B8CFE0DFB0B49285E830D /* Feed.swift */; };
+		15291FCE2CC1C56F2853FA98 /* TideChartCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8850B118430D4CAE8A448B71 /* TideChartCard.swift */; };
+		2417A923F5006A688A7E3340 /* LiveTideService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78193C048DC546AC71FFFD87 /* LiveTideService.swift */; };
+		28F7B5466C98DB0B0661CAFF /* WaterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A87A8C96B64CB3D08C34C43D /* WaterView.swift */; };
+		2A31D559A1DDD76E5968697C /* TidewayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F59206AFABCF9354282EFCF4 /* TidewayWidget.swift */; };
+		2DA1EB650069B9CE8756EAD2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3442A06261454E82FFD47D9 /* SettingsView.swift */; };
+		3030F1C4B8C34F0002559400 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 774257B24B2E00D5D0F766E8 /* Diagnostics.swift */; };
+		34EFCACB241FE337239C3966 /* KingstonService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B44D830441983E3E84CCD00D /* KingstonService.swift */; };
+		3B418EFACA08A45382959CFF /* Tideway.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69A80E791A2526106774C60E /* Tideway.swift */; };
+		3BB0E490050EBF783733E783 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DF3F5BA3CC2B1EC00188B1A /* Formatting.swift */; };
+		3CE961FE95958F3FECE739F4 /* PLAFlagWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9479F6C0913BF3479A9E0B26 /* PLAFlagWidget.swift */; };
+		4074B85054F8C3CF7137EBA3 /* Glass.swift in Sources */ = {isa = PBXBuildFile; fileRef = A38E8DD8AEF6E6B479AA58D5 /* Glass.swift */; };
+		5073D523D64CC6FB9A32C70C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 05A7B4554E60BF15E807F6FA /* Assets.xcassets */; };
+		5457D6F7BAC19080096D662F /* WindyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7FDAC046C69A7D1FABABA0D /* WindyService.swift */; };
+		56FE2FD3AB339D2453FC3509 /* RiverBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BDB6ED0AB08B04C478A655C /* RiverBackground.swift */; };
+		574901141EE1FB4A477DD846 /* Feed.swift in Sources */ = {isa = PBXBuildFile; fileRef = E79B8CFE0DFB0B49285E830D /* Feed.swift */; };
+		60270B82ACE8BB3DDD02D931 /* WindView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06F45A96D1882D70918D64CC /* WindView.swift */; };
+		60AF696EDFD72DB87BB57AD2 /* StormOverflowService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C16410322B260431C6FE884 /* StormOverflowService.swift */; };
+		68E3A0ACCF8DBE7801C35962 /* Clubs.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1C18130C3DBDC065780F468 /* Clubs.swift */; };
+		693290308A61F166F22F0C98 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E265BFB118A26773DBB5B07 /* LocationManager.swift */; };
+		7304A3A6F6D544E30DBB4411 /* FeedService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC9179D7711B0C0FAA2154C /* FeedService.swift */; };
+		7E6CA919398E69FFB6B3B5EE /* ObservationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F470D185AA39CB9B38145DE /* ObservationService.swift */; };
+		839D621DE764B58EEA727832 /* FeedService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC9179D7711B0C0FAA2154C /* FeedService.swift */; };
+		91721D93129CDFF6B9185EBB /* RiverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58A35DBA394D1490743468F6 /* RiverView.swift */; };
+		9A5BF9963D56299206748D83 /* SampleFeed.json in Resources */ = {isa = PBXBuildFile; fileRef = E25948DC4BBFB555F2BFBDC8 /* SampleFeed.json */; };
+		9BFDC96E1D3CBCF9D0B9EEB2 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 774257B24B2E00D5D0F766E8 /* Diagnostics.swift */; };
+		A53DFEBD9F275A7872D2DBA1 /* TidewayHubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F586DCB1146B3BA62F903AB9 /* TidewayHubApp.swift */; };
+		A70391917C0F78B73E0964EC /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08D3B63BF63EBFEFE23510D1 /* AppStore.swift */; };
+		AB8E5A5D3BDF90B56152C663 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57796AC248564E18A818A116 /* RootView.swift */; };
+		C302DC1B3C35235881888458 /* Time.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9864F576C5E03203B0D20D26 /* Time.swift */; };
+		D188E965AAEFABD002F0527C /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDC2666D731BA984B69EDE94 /* WeatherService.swift */; };
+		D2821068DFD04062D61E270F /* Time.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9864F576C5E03203B0D20D26 /* Time.swift */; };
+		D295A058C59880A518B73688 /* FlagView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 963C44141E4D908BAD94E2B1 /* FlagView.swift */; };
+		D449986C3C29A93C5B54C2AA /* AlertService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBA751E1752CD01AA772AD28 /* AlertService.swift */; };
+		DA31FF84CB5622AD69B3578F /* SunTimes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A11C2D65E1A876B611C645E /* SunTimes.swift */; };
+		EAC238E95BB1EDCEE1B1A7B7 /* TidewayWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 857E4B748BB6C74669574D14 /* TidewayWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F0E1DD3134F50E0A2AEB8B04 /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48EF8FBE360105853DE284D8 /* WeatherView.swift */; };
+		F18A551E1A4A3E30A656D2D7 /* FlagColour.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42542C64368BF20F3685F37C /* FlagColour.swift */; };
+		FC046CC453EC881AE110CEFC /* FlagColour.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42542C64368BF20F3685F37C /* FlagColour.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2C324BC92A0C8BD7C18C104D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E68CEC15420D39FA01A1BFEC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B82CB76093E7BB51A915BBC7;
+			remoteInfo = TidewayWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D982486AE8A4788317FE667E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				EAC238E95BB1EDCEE1B1A7B7 /* TidewayWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05A7B4554E60BF15E807F6FA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		06F45A96D1882D70918D64CC /* WindView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindView.swift; sourceTree = "<group>"; };
+		08D3B63BF63EBFEFE23510D1 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		1A11C2D65E1A876B611C645E /* SunTimes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunTimes.swift; sourceTree = "<group>"; };
+		39FE2A11107BE48026697179 /* FlagGauge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagGauge.swift; sourceTree = "<group>"; };
+		3A2E55D7DF61A39395346FAF /* TidewayHub.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TidewayHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		42542C64368BF20F3685F37C /* FlagColour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagColour.swift; sourceTree = "<group>"; };
+		48EF8FBE360105853DE284D8 /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
+		4C16410322B260431C6FE884 /* StormOverflowService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StormOverflowService.swift; sourceTree = "<group>"; };
+		57796AC248564E18A818A116 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		58A35DBA394D1490743468F6 /* RiverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiverView.swift; sourceTree = "<group>"; };
+		69A80E791A2526106774C60E /* Tideway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tideway.swift; sourceTree = "<group>"; };
+		774257B24B2E00D5D0F766E8 /* Diagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diagnostics.swift; sourceTree = "<group>"; };
+		78193C048DC546AC71FFFD87 /* LiveTideService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveTideService.swift; sourceTree = "<group>"; };
+		7BDB6ED0AB08B04C478A655C /* RiverBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiverBackground.swift; sourceTree = "<group>"; };
+		7F470D185AA39CB9B38145DE /* ObservationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationService.swift; sourceTree = "<group>"; };
+		857E4B748BB6C74669574D14 /* TidewayWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = TidewayWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8850B118430D4CAE8A448B71 /* TideChartCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideChartCard.swift; sourceTree = "<group>"; };
+		8E265BFB118A26773DBB5B07 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		9479F6C0913BF3479A9E0B26 /* PLAFlagWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PLAFlagWidget.swift; sourceTree = "<group>"; };
+		963C44141E4D908BAD94E2B1 /* FlagView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagView.swift; sourceTree = "<group>"; };
+		9864F576C5E03203B0D20D26 /* Time.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Time.swift; sourceTree = "<group>"; };
+		9DF3F5BA3CC2B1EC00188B1A /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		A38E8DD8AEF6E6B479AA58D5 /* Glass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glass.swift; sourceTree = "<group>"; };
+		A87A8C96B64CB3D08C34C43D /* WaterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterView.swift; sourceTree = "<group>"; };
+		B44D830441983E3E84CCD00D /* KingstonService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KingstonService.swift; sourceTree = "<group>"; };
+		BFC9179D7711B0C0FAA2154C /* FeedService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedService.swift; sourceTree = "<group>"; };
+		C7FDAC046C69A7D1FABABA0D /* WindyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindyService.swift; sourceTree = "<group>"; };
+		CDC2666D731BA984B69EDE94 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		D9724BC4531FB2AC5C982E0C /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		DBA751E1752CD01AA772AD28 /* AlertService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertService.swift; sourceTree = "<group>"; };
+		E1C18130C3DBDC065780F468 /* Clubs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clubs.swift; sourceTree = "<group>"; };
+		E25948DC4BBFB555F2BFBDC8 /* SampleFeed.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = SampleFeed.json; sourceTree = "<group>"; };
+		E79B8CFE0DFB0B49285E830D /* Feed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feed.swift; sourceTree = "<group>"; };
+		F3442A06261454E82FFD47D9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F586DCB1146B3BA62F903AB9 /* TidewayHubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TidewayHubApp.swift; sourceTree = "<group>"; };
+		F59206AFABCF9354282EFCF4 /* TidewayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TidewayWidget.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2D3FCFDA2F2484FD9E9ED2F7 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				39FE2A11107BE48026697179 /* FlagGauge.swift */,
+				9DF3F5BA3CC2B1EC00188B1A /* Formatting.swift */,
+				A38E8DD8AEF6E6B479AA58D5 /* Glass.swift */,
+				9479F6C0913BF3479A9E0B26 /* PLAFlagWidget.swift */,
+				7BDB6ED0AB08B04C478A655C /* RiverBackground.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		31C31E6658583B8FA4A53242 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				05A7B4554E60BF15E807F6FA /* Assets.xcassets */,
+				E25948DC4BBFB555F2BFBDC8 /* SampleFeed.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		57A5B6B57E6EF1103F1DA33B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A2E55D7DF61A39395346FAF /* TidewayHub.app */,
+				857E4B748BB6C74669574D14 /* TidewayWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		65EE10B3858EBEA2FC022DBD /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DBA751E1752CD01AA772AD28 /* AlertService.swift */,
+				BFC9179D7711B0C0FAA2154C /* FeedService.swift */,
+				B44D830441983E3E84CCD00D /* KingstonService.swift */,
+				78193C048DC546AC71FFFD87 /* LiveTideService.swift */,
+				8E265BFB118A26773DBB5B07 /* LocationManager.swift */,
+				7F470D185AA39CB9B38145DE /* ObservationService.swift */,
+				4C16410322B260431C6FE884 /* StormOverflowService.swift */,
+				CDC2666D731BA984B69EDE94 /* WeatherService.swift */,
+				C7FDAC046C69A7D1FABABA0D /* WindyService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		69C9B84E42AB97B83B1D1F17 /* TidewayHub */ = {
+			isa = PBXGroup;
+			children = (
+				9F1CCF713901547B9A76DF3F /* App */,
+				B3609A049F44E9F3189129C9 /* Domain */,
+				EE38B4EED56BF8E68F536045 /* Models */,
+				31C31E6658583B8FA4A53242 /* Resources */,
+				65EE10B3858EBEA2FC022DBD /* Services */,
+				CB3679EA4B26401C665318C5 /* Views */,
+			);
+			path = TidewayHub;
+			sourceTree = "<group>";
+		};
+		6E0880C795B6574DA6EDB442 /* TidewayWidget */ = {
+			isa = PBXGroup;
+			children = (
+				F59206AFABCF9354282EFCF4 /* TidewayWidget.swift */,
+			);
+			path = TidewayWidget;
+			sourceTree = "<group>";
+		};
+		8C5EC23CE362114867A59137 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				D9724BC4531FB2AC5C982E0C /* App.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		9F1CCF713901547B9A76DF3F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				08D3B63BF63EBFEFE23510D1 /* AppStore.swift */,
+				774257B24B2E00D5D0F766E8 /* Diagnostics.swift */,
+				57796AC248564E18A818A116 /* RootView.swift */,
+				F586DCB1146B3BA62F903AB9 /* TidewayHubApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B3609A049F44E9F3189129C9 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				E1C18130C3DBDC065780F468 /* Clubs.swift */,
+				1A11C2D65E1A876B611C645E /* SunTimes.swift */,
+				69A80E791A2526106774C60E /* Tideway.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		CB3679EA4B26401C665318C5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				963C44141E4D908BAD94E2B1 /* FlagView.swift */,
+				58A35DBA394D1490743468F6 /* RiverView.swift */,
+				F3442A06261454E82FFD47D9 /* SettingsView.swift */,
+				8850B118430D4CAE8A448B71 /* TideChartCard.swift */,
+				A87A8C96B64CB3D08C34C43D /* WaterView.swift */,
+				48EF8FBE360105853DE284D8 /* WeatherView.swift */,
+				06F45A96D1882D70918D64CC /* WindView.swift */,
+				2D3FCFDA2F2484FD9E9ED2F7 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DFD3C9D71D5BCD4D25EC3ECE = {
+			isa = PBXGroup;
+			children = (
+				8C5EC23CE362114867A59137 /* Config */,
+				69C9B84E42AB97B83B1D1F17 /* TidewayHub */,
+				6E0880C795B6574DA6EDB442 /* TidewayWidget */,
+				57A5B6B57E6EF1103F1DA33B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EE38B4EED56BF8E68F536045 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E79B8CFE0DFB0B49285E830D /* Feed.swift */,
+				42542C64368BF20F3685F37C /* FlagColour.swift */,
+				9864F576C5E03203B0D20D26 /* Time.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		59A289D4868D36297258F3E0 /* TidewayHub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5E02A34C58E5AAEEE620CD2E /* Build configuration list for PBXNativeTarget "TidewayHub" */;
+			buildPhases = (
+				046236ABBC08BFD4E3DDD035 /* Sources */,
+				073DD01708735C7A7CBC13FE /* Resources */,
+				D982486AE8A4788317FE667E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F948B936A7B48566214B5B0C /* PBXTargetDependency */,
+			);
+			name = TidewayHub;
+			packageProductDependencies = (
+			);
+			productName = TidewayHub;
+			productReference = 3A2E55D7DF61A39395346FAF /* TidewayHub.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B82CB76093E7BB51A915BBC7 /* TidewayWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 61110848B7E41DEE1C7E8474 /* Build configuration list for PBXNativeTarget "TidewayWidget" */;
+			buildPhases = (
+				E86F9F45A082EED7A72CB84F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TidewayWidget;
+			packageProductDependencies = (
+			);
+			productName = TidewayWidget;
+			productReference = 857E4B748BB6C74669574D14 /* TidewayWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E68CEC15420D39FA01A1BFEC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					59A289D4868D36297258F3E0 = {
+						DevelopmentTeam = ZD4378PZJN;
+						ProvisioningStyle = Automatic;
+					};
+					B82CB76093E7BB51A915BBC7 = {
+						DevelopmentTeam = ZD4378PZJN;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 00C66FF04A4B60E1038E0037 /* Build configuration list for PBXProject "TidewayHub" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DFD3C9D71D5BCD4D25EC3ECE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 57A5B6B57E6EF1103F1DA33B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				59A289D4868D36297258F3E0 /* TidewayHub */,
+				B82CB76093E7BB51A915BBC7 /* TidewayWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		073DD01708735C7A7CBC13FE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5073D523D64CC6FB9A32C70C /* Assets.xcassets in Resources */,
+				9A5BF9963D56299206748D83 /* SampleFeed.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		046236ABBC08BFD4E3DDD035 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D449986C3C29A93C5B54C2AA /* AlertService.swift in Sources */,
+				A70391917C0F78B73E0964EC /* AppStore.swift in Sources */,
+				68E3A0ACCF8DBE7801C35962 /* Clubs.swift in Sources */,
+				3030F1C4B8C34F0002559400 /* Diagnostics.swift in Sources */,
+				08EAA27284485A4BF68A976A /* Feed.swift in Sources */,
+				7304A3A6F6D544E30DBB4411 /* FeedService.swift in Sources */,
+				FC046CC453EC881AE110CEFC /* FlagColour.swift in Sources */,
+				02B31C277033D1DAE287A546 /* FlagGauge.swift in Sources */,
+				D295A058C59880A518B73688 /* FlagView.swift in Sources */,
+				3BB0E490050EBF783733E783 /* Formatting.swift in Sources */,
+				4074B85054F8C3CF7137EBA3 /* Glass.swift in Sources */,
+				34EFCACB241FE337239C3966 /* KingstonService.swift in Sources */,
+				2417A923F5006A688A7E3340 /* LiveTideService.swift in Sources */,
+				693290308A61F166F22F0C98 /* LocationManager.swift in Sources */,
+				7E6CA919398E69FFB6B3B5EE /* ObservationService.swift in Sources */,
+				3CE961FE95958F3FECE739F4 /* PLAFlagWidget.swift in Sources */,
+				56FE2FD3AB339D2453FC3509 /* RiverBackground.swift in Sources */,
+				91721D93129CDFF6B9185EBB /* RiverView.swift in Sources */,
+				AB8E5A5D3BDF90B56152C663 /* RootView.swift in Sources */,
+				2DA1EB650069B9CE8756EAD2 /* SettingsView.swift in Sources */,
+				60AF696EDFD72DB87BB57AD2 /* StormOverflowService.swift in Sources */,
+				DA31FF84CB5622AD69B3578F /* SunTimes.swift in Sources */,
+				15291FCE2CC1C56F2853FA98 /* TideChartCard.swift in Sources */,
+				3B418EFACA08A45382959CFF /* Tideway.swift in Sources */,
+				A53DFEBD9F275A7872D2DBA1 /* TidewayHubApp.swift in Sources */,
+				D2821068DFD04062D61E270F /* Time.swift in Sources */,
+				28F7B5466C98DB0B0661CAFF /* WaterView.swift in Sources */,
+				D188E965AAEFABD002F0527C /* WeatherService.swift in Sources */,
+				F0E1DD3134F50E0A2AEB8B04 /* WeatherView.swift in Sources */,
+				60270B82ACE8BB3DDD02D931 /* WindView.swift in Sources */,
+				5457D6F7BAC19080096D662F /* WindyService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E86F9F45A082EED7A72CB84F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BFDC96E1D3CBCF9D0B9EEB2 /* Diagnostics.swift in Sources */,
+				574901141EE1FB4A477DD846 /* Feed.swift in Sources */,
+				839D621DE764B58EEA727832 /* FeedService.swift in Sources */,
+				F18A551E1A4A3E30A656D2D7 /* FlagColour.swift in Sources */,
+				2A31D559A1DDD76E5968697C /* TidewayWidget.swift in Sources */,
+				C302DC1B3C35235881888458 /* Time.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F948B936A7B48566214B5B0C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B82CB76093E7BB51A915BBC7 /* TidewayWidget */;
+			targetProxy = 2C324BC92A0C8BD7C18C104D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		18B0D30CEE15923A958B046A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D9724BC4531FB2AC5C982E0C /* App.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZD4378PZJN;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TidewayHub/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tideway Hub";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Lets the app notice when you arrive at your home club and show the flag, forecast and next tide on your lock screen. Only used if you turn on Arriving at my club.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Shows the wind relative to the stretch of river you're on.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.elka.tidewayhub.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2379C1CC75FF402E95D73687 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ZD4378PZJN;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4154FA7E0894F35CDD6F0062 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D9724BC4531FB2AC5C982E0C /* App.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZD4378PZJN;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TidewayHub/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tideway Hub";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Lets the app notice when you arrive at your home club and show the flag, forecast and next tide on your lock screen. Only used if you turn on Arriving at my club.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Shows the wind relative to the stretch of river you're on.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.elka.tidewayhub.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7027B6D067475124CA3E88B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZD4378PZJN;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TidewayWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.elka.tidewayhub.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B54F29AB2A5628666615FF8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ZD4378PZJN;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E77E2B48CC1349C27A381568 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = ZD4378PZJN;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TidewayWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.elka.tidewayhub.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00C66FF04A4B60E1038E0037 /* Build configuration list for PBXProject "TidewayHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B54F29AB2A5628666615FF8E /* Debug */,
+				2379C1CC75FF402E95D73687 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5E02A34C58E5AAEEE620CD2E /* Build configuration list for PBXNativeTarget "TidewayHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4154FA7E0894F35CDD6F0062 /* Debug */,
+				18B0D30CEE15923A958B046A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		61110848B7E41DEE1C7E8474 /* Build configuration list for PBXNativeTarget "TidewayWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E77E2B48CC1349C27A381568 /* Debug */,
+				7027B6D067475124CA3E88B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E68CEC15420D39FA01A1BFEC /* Project object */;
+}
